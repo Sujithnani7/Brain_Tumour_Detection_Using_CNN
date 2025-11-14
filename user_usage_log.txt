@@ -1,0 +1,3 @@
+[2025-10-21 22:07:11] User: Guest, Action: Guest access from landing
+[2025-10-21 22:07:18] User: Guest, Action: Prediction: No Tumor
+[2025-10-21 22:07:23] User: Guest, Action: Logout

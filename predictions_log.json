@@ -1,0 +1,20 @@
+[
+    {
+        "username": "Guest",
+        "result": "No Tumor",
+        "confidence": 0.9999998738550033,
+        "timestamp": "2025-10-21T22:12:15.746556"
+    },
+    {
+        "username": "Guest",
+        "result": "Tumor Detected",
+        "confidence": 0.9999993443489075,
+        "timestamp": "2025-10-21T22:12:35.358020"
+    },
+    {
+        "username": "admin",
+        "result": "Tumor Detected",
+        "confidence": 0.9999920725822449,
+        "timestamp": "2025-10-21T22:15:51.305376"
+    }
+]

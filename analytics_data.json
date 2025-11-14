@@ -1,0 +1,106 @@
+{
+    "activities": [
+        {
+            "username": "admin",
+            "action": "Login successful",
+            "details": "",
+            "timestamp": "2025-10-19T17:34:13.363270"
+        },
+        {
+            "username": "Guest",
+            "action": "Guest login",
+            "details": "",
+            "timestamp": "2025-10-21T10:57:35.430635"
+        },
+        {
+            "username": "Guest",
+            "action": "Logout",
+            "details": "",
+            "timestamp": "2025-10-21T10:59:03.417079"
+        },
+        {
+            "username": "admin",
+            "action": "Login successful",
+            "details": "",
+            "timestamp": "2025-10-21T11:01:03.028265"
+        },
+        {
+            "username": "admin",
+            "action": "Started model training",
+            "details": "Epochs: 2, Batch: 13",
+            "timestamp": "2025-10-21T11:01:47.077807"
+        },
+        {
+            "username": "admin",
+            "action": "Started model training",
+            "details": "Epochs: 2, Batch: 8",
+            "timestamp": "2025-10-21T11:04:22.351599"
+        },
+        {
+            "username": "admin",
+            "action": "Login successful",
+            "details": "",
+            "timestamp": "2025-10-21T11:07:13.364109"
+        },
+        {
+            "username": "admin",
+            "action": "Logout",
+            "details": "",
+            "timestamp": "2025-10-21T11:08:54.754900"
+        },
+        {
+            "username": "user",
+            "action": "Login successful",
+            "details": "",
+            "timestamp": "2025-10-21T11:09:07.557738"
+        },
+        {
+            "username": "Guest",
+            "action": "Guest login",
+            "details": "",
+            "timestamp": "2025-10-21T22:03:22.069981"
+        },
+        {
+            "username": "Guest",
+            "action": "Guest login",
+            "details": "",
+            "timestamp": "2025-10-21T22:08:57.336711"
+        },
+        {
+            "username": "Guest",
+            "action": "Guest login",
+            "details": "",
+            "timestamp": "2025-10-21T22:12:04.648819"
+        },
+        {
+            "username": "Guest",
+            "action": "Prediction made",
+            "details": "No Tumor",
+            "timestamp": "2025-10-21T22:12:15.784556"
+        },
+        {
+            "username": "Guest",
+            "action": "Prediction made",
+            "details": "Tumor Detected",
+            "timestamp": "2025-10-21T22:12:35.388024"
+        },
+        {
+            "username": "Guest",
+            "action": "Logout",
+            "details": "",
+            "timestamp": "2025-10-21T22:14:59.180482"
+        },
+        {
+            "username": "admin",
+            "action": "Login successful",
+            "details": "",
+            "timestamp": "2025-10-21T22:15:07.311524"
+        },
+        {
+            "username": "admin",
+            "action": "Prediction made",
+            "details": "Tumor Detected",
+            "timestamp": "2025-10-21T22:15:51.312609"
+        }
+    ]
+}
